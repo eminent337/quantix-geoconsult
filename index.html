@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solution for Precision Geomatics &amp; Surveying | QUANTIX Geoconsult</title>
+  <meta name="description" content="QUANTIX Geoconsult delivers precision land surveying, drone photogrammetry, LiDAR scanning, GIS spatial analysis, and engineering mapping solutions." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='12' fill='%230f1f1f'/%3E%3Cpath d='M32 9L50 15V31C50 43.5 41.5 51.5 32 56C22.5 51.5 14 43.5 14 31V15L32 9Z' stroke='%231c9a67' stroke-width='2.6'/%3E%3Cpath d='M32 4V60M10 24H54M10 38H54' stroke='%23b39c4d' stroke-width='1.8' stroke-opacity='0.85'/%3E%3Cpath d='M16 28C22 21 29 29 36 22C42 16 46 21 48 25M16 36C24 30 30 43 40 34C44 30 47 33 49 36' stroke='%23d7e4dc' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='24' r='2.5' fill='%231c9a67'/%3E%3Ccircle cx='32' cy='38' r='2.5' fill='%23b39c4d'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- Top Utility Bar (#2a4139) -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-note">Licensed <strong>Geomatic Engineering</strong> Practice</div>
+      <div class="topbar-icons" aria-label="Utilities and social links">
+        <a href="#solutions" id="searchToggle" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </a>
+        <a href="#contact" aria-label="LinkedIn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+        </a>
+        <a href="#contact" aria-label="YouTube">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+        </a>
+        <a href="#contact" aria-label="Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#contact" aria-label="X">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#contact" aria-label="Facebook">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navbar (#122222) -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="QUANTIX Geoconsult Home">
+        <svg viewBox="0 0 100 108" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="qxNavGrad" x1="12" y1="88" x2="88" y2="18" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#2c6f9c"/>
+              <stop offset="52%" stop-color="#4e948c"/>
+              <stop offset="100%" stop-color="#c4d3cc"/>
+            </linearGradient>
+            <clipPath id="qxNavShield">
+              <path d="M50 14C37 14 25 18 17 22V54C17 74 33 88 50 96C67 88 83 74 83 54V22C75 18 63 14 50 14Z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#qxNavShield)" stroke="url(#qxNavGrad)" stroke-width="2.1" stroke-linecap="round">
+            <path d="M12 31C23 21 31 19 42 26C52 33 46 44 33 43C20 42 14 34 26 24"/>
+            <path d="M15 49C28 39 39 46 44 59C49 71 39 81 26 78"/>
+            <path d="M22 65C32 58 38 66 36 74C34 81 42 86 52 80C62 74 68 58 84 62"/>
+            <path d="M40 16C50 26 60 18 70 28C79 37 68 48 56 46C46 44 43 57 54 64C64 70 76 58 87 49"/>
+            <path d="M56 14C66 24 72 28 84 26"/>
+            <path d="M52 32C60 32 67 27 76 34"/>
+            <path d="M16 58C26 51 35 55 41 64"/>
+            <path d="M60 76C68 72 74 75 81 71"/>
+          </g>
+          <path d="M50 14C37 14 25 18 17 22V54C17 74 33 88 50 96C67 88 83 74 83 54V22C75 18 63 14 50 14Z" stroke="url(#qxNavGrad)" stroke-width="3.2" stroke-linejoin="round"/>
+          <g stroke="url(#qxNavGrad)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M50 4V96"/>
+            <path d="M33 7V86"/>
+            <path d="M67 7V86"/>
+            <path d="M8 29H92"/>
+            <path d="M8 50H92"/>
+            <path d="M11 71H89"/>
+          </g>
+          <g fill="#0f1f1f" stroke="url(#qxNavGrad)" stroke-width="2.2">
+            <circle cx="33" cy="29" r="3.4"/>
+            <circle cx="50" cy="29" r="3.4"/>
+            <circle cx="67" cy="29" r="3.4"/>
+            <circle cx="50" cy="50" r="3.8"/>
+            <circle cx="67" cy="50" r="3.4"/>
+            <circle cx="33" cy="71" r="3.6"/>
+            <circle cx="67" cy="71" r="3.4"/>
+          </g>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-primary">QUANTIX</span>
+          <span class="brand-sub">GEOCONSULT</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#top">Home</a>
+        <a href="#solutions" class="active">Solution <svg width="10" height="10" viewBox="0 0 12 12" fill="currentColor"><path d="M2 4l4 4 4-4z"/></svg></a>
+        <a href="#comparison">About Us</a>
+        <a href="#solutions">Projects <svg width="10" height="10" viewBox="0 0 12 12" fill="currentColor"><path d="M2 4l4 4 4-4z"/></svg></a>
+        <a href="#solutions">Equipment</a>
+        <a href="#solutions">Partners</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">Site Assessment</a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div class="search-overlay" id="searchOverlay">
+      <div class="container">
+        <form id="siteSearchForm">
+          <input type="text" id="siteSearchInput" placeholder="Search capabilities (e.g. Drone, LiDAR, GNSS, GIS)..." />
+          <button type="submit">Find</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section — exact full-bleed dark globe photograph + 3 stacked elements -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="gradient-text">The Industry-leader Technology</h1>
+        <h3 class="gradient-text">The most comprehensive geomatics &amp; surveying solution</h3>
+        <h4>Mapping the land, critical infrastructure, and communities with reliable, high-precision spatial data.</h4>
+      </div>
+    </section>
+
+    <!-- Warm Cream Comparison Graphic (directly on #fefae0 canvas) -->
+    <section class="cream-chart-section" id="comparison">
+      <div class="container cream-chart-wrap">
+        <svg viewBox="0 0 980 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QUANTIX Geoconsult integrated workflow versus traditional surveying timeline">
+          <defs>
+            <pattern id="greenDots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+              <circle cx="9" cy="9" r="2.1" fill="#1c7c54" fill-opacity="0.34"/>
+            </pattern>
+            <pattern id="goldDots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+              <circle cx="9" cy="9" r="2.1" fill="#b39c4d" fill-opacity="0.32"/>
+            </pattern>
+            <linearGradient id="qxChartGrad" x1="-38" y1="36" x2="38" y2="-36" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0f3557"/>
+              <stop offset="55%" stop-color="#3c6666"/>
+              <stop offset="100%" stop-color="#8b9694"/>
+            </linearGradient>
+            <clipPath id="qxChartShield">
+              <path d="M0 -34C-12 -34 -22 -30 -30 -26V4C-30 22 -15 34 0 41C15 34 30 22 30 4V-26C22 -30 12 -34 0 -34Z"/>
+            </clipPath>
+          </defs>
+
+          <rect x="130" y="26" width="180" height="360" fill="url(#greenDots)"/>
+          <rect x="310" y="26" width="210" height="360" fill="url(#goldDots)"/>
+
+          <line x1="130" y1="386" x2="915" y2="386" stroke="#0f1f1f" stroke-width="2.2"/>
+          <path d="M908 378 L924 386 L908 394 Z" fill="#0f1f1f"/>
+          <line x1="130" y1="386" x2="130" y2="20" stroke="#0f1f1f" stroke-width="2.2"/>
+          <path d="M122 26 L130 10 L138 26 Z" fill="#0f1f1f"/>
+
+          <text x="220" y="42" text-anchor="middle" font-family="Poppins" font-size="14" font-weight="500" fill="#1c352d">Integrated capture</text>
+          <text x="415" y="42" text-anchor="middle" font-family="Poppins" font-size="14" font-weight="500" fill="#7d6b2d">Manual survey</text>
+
+          <g transform="translate(220, 122)">
+            <g clip-path="url(#qxChartShield)" stroke="url(#qxChartGrad)" stroke-width="1.8" stroke-linecap="round">
+              <path d="M-32 -18C-22 -26 -14 -27 -5 -21C4 -15 -2 -5 -14 -7C-25 -9 -28 -16 -18 -24"/>
+              <path d="M-30 0C-18 -9 -8 -2 -4 10C0 21 -9 29 -20 26"/>
+              <path d="M-24 14C-15 8 -9 16 -11 23C-13 29 -5 33 4 27C13 21 18 7 32 10"/>
+              <path d="M-8 -30C1 -21 9 -28 18 -19C26 -10 16 0 5 -2C-4 -4 -7 8 3 14C12 19 23 8 32 0"/>
+            </g>
+            <path d="M0 -34C-12 -34 -22 -30 -30 -26V4C-30 22 -15 34 0 41C15 34 30 22 30 4V-26C22 -30 12 -34 0 -34Z" stroke="url(#qxChartGrad)" stroke-width="2.6" stroke-linejoin="round"/>
+            <path d="M0 -42V41M-15 -39V32M15 -39V32M-37 -20H37M-37 0H37M-34 20H34" stroke="url(#qxChartGrad)" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="-15" cy="-20" r="2.7" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <circle cx="0" cy="-20" r="2.7" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <circle cx="15" cy="-20" r="2.7" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <circle cx="0" cy="0" r="3" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <circle cx="15" cy="0" r="2.7" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <circle cx="-15" cy="20" r="2.8" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <circle cx="15" cy="20" r="2.7" fill="#fefae0" stroke="url(#qxChartGrad)" stroke-width="1.8"/>
+            <text x="0" y="65" text-anchor="middle" font-family="Poppins" font-size="22" font-weight="700" letter-spacing="1.6" fill="#0f3557">QUANTIX</text>
+            <text x="0" y="83" text-anchor="middle" font-family="Poppins" font-size="11.5" font-weight="400" letter-spacing="2.8" fill="#526a67">GEOCONSULT</text>
+          </g>
+
+          <line x1="124" y1="168" x2="136" y2="168" stroke="#0f1f1f" stroke-width="2"/>
+          <circle cx="130" cy="168" r="3" fill="#0f1f1f"/>
+          <text x="114" y="164" text-anchor="end" font-family="Poppins" font-size="14" fill="#2f2f2f">Out of</text>
+          <text x="114" y="182" text-anchor="end" font-family="Poppins" font-size="14" fill="#2f2f2f">schedule</text>
+
+          <line x1="124" y1="296" x2="136" y2="296" stroke="#0f1f1f" stroke-width="2"/>
+          <circle cx="130" cy="296" r="3" fill="#0f1f1f"/>
+          <text x="114" y="292" text-anchor="end" font-family="Poppins" font-size="14" fill="#2f2f2f">On track</text>
+          <text x="114" y="310" text-anchor="end" font-family="Poppins" font-size="14" fill="#2f2f2f">&amp; verified</text>
+
+          <g>
+            <circle cx="250" cy="285" r="44" fill="#122222" stroke="#1c7c54" stroke-width="3"/>
+            <path d="M225 292 L242 272 L256 286 L276 266" stroke="#36b37e" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="242" cy="272" r="3.5" fill="#b39c4d"/>
+            <circle cx="276" cy="266" r="3.5" fill="#fefae0"/>
+          </g>
+          <circle cx="408" cy="268" r="18" fill="#4f6d52" fill-opacity="0.8"/>
+          <path d="M401 268 L408 261 L415 268" stroke="#fefae0" stroke-width="2" stroke-linecap="round"/>
+
+          <path d="M210 366 C 285 364, 345 356, 395 344" stroke="#62c43a" stroke-width="5" stroke-linecap="round"/>
+
+          <text x="220" y="420" text-anchor="middle" font-family="Poppins" font-size="15" font-weight="600" fill="#1c7c54">24 to 48 hours</text>
+          <text x="415" y="420" text-anchor="middle" font-family="Poppins" font-size="15" font-weight="500" fill="#7d6b2d">2 to 3 weeks</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Dark Solutions Timeline Section (Exact SenseNet Architecture + Real Photos) -->
+    <section class="solutions-section" id="solutions">
+      <div class="container">
+        <div class="solutions-header">
+          <h2 class="gradient-text">How QUANTIX Geoconsult makes it possible?</h2>
+          <div class="center-drop-arrow" aria-hidden="true">
+            <div class="center-drop-dot"></div>
+            <div class="center-drop-line"></div>
+          </div>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- Pillar 1 -->
+          <div class="pillar-block">
+            <div class="pillar-head">
+              <h3>Acquisition Technologies</h3>
+              <p>Cutting-edge field technology that provides fast and accurate spatial capture</p>
+            </div>
+
+            <div class="pillar-rows">
+              <article class="solution-row">
+                <div class="row-num">01</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>RTK GNSS &amp; Total Stations</h4>
+                    <p class="card-desc">Millimeter-to-centimeter terrestrial positioning for geodetic control, boundaries, and setting out.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Cadastral boundaries, subdivisions, roads, bridges, pipelines, and construction sites.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>Before excavation or design begins, our control networks anchor every coordinate accurately.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-01-gnss.jpg" alt="Surveyor operating a robotic total station and RTK GNSS receiver at dusk" loading="lazy" />
+                </div>
+              </article>
+
+              <article class="solution-row">
+                <div class="row-num">02</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>UAV / Drone Photogrammetry</h4>
+                    <p class="card-desc">High-resolution aerial mapping delivering crisp orthomosaics, contours, and 3D site meshes.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Forests, remote estates, powerlines, utilities, mining pits, and highway corridors.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>Rapid coverage across hundreds of hectares with RTK-georeferenced imagery and elevation models.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-02-drone.jpg" alt="RTK mapping drone hovering above green forest terrain during golden hour" loading="lazy" />
+                </div>
+              </article>
+
+              <article class="solution-row">
+                <div class="row-num">03</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>LiDAR &amp; 3D Laser Scanning</h4>
+                    <p class="card-desc">Accelerate corridor and structural modeling with dense, measurable point clouds.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Ideal for dense canopy, complex industrial plants, heritage buildings, and BIM retrofits.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>No personnel exposure to hazardous areas; millimeter-accurate 3D digital twins in hours.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-03-lidar.jpg" alt="3D terrestrial LiDAR point cloud of a steel arch bridge and rocky terrain" loading="lazy" />
+                </div>
+              </article>
+
+              <article class="solution-row">
+                <div class="row-num">04</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>Hydrographic &amp; Bathymetric Surveys</h4>
+                    <p class="card-desc">On-the-water sonar sensors map submerged terrain, channels, and reservoir beds.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Ports, harbors, dams, river crossings, dredging operations, and coastal zones.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>Accurate depth contours and siltation insights for safe navigation and marine engineering.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-04-hydro.jpg" alt="Hydrographic survey vessel with bathymetric seabed contours" loading="lazy" />
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="pillar-block">
+            <div class="pillar-head">
+              <h3>Spatial Analysis</h3>
+              <p>Turning raw observations into reliable engineering models and geospatial intelligence</p>
+            </div>
+
+            <div class="pillar-rows">
+              <article class="solution-row">
+                <div class="row-num">05</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>Topographic &amp; Cadastral Mapping</h4>
+                    <p class="card-desc">Know every contour, feature, and parcel boundary with legal and design clarity.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Master planning, land registration, real estate estates, utilities, and industrial zones.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>Actionable survey plans, verified elevations, and dispute-free boundary documentation.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-05-topo.jpg" alt="Dark-toned topographic contour and cadastral parcel boundary map" loading="lazy" />
+                </div>
+              </article>
+
+              <article class="solution-row">
+                <div class="row-num">06</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>DTM / DSM &amp; Volumetric Analysis</h4>
+                    <p class="card-desc">Accurate earthwork quantities, stockpile inventories, and watershed modeling.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Mining sites, quarries, landfills, and large civil infrastructure earthworks.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>Verifies contractor quantities and inventory audits using repeatable 3D surface comparisons.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-06-dtm.jpg" alt="Aerial quarry terrain with 3D Digital Terrain Model elevation wireframe overlay" loading="lazy" />
+                </div>
+              </article>
+
+              <article class="solution-row">
+                <div class="row-num">07</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>Deformation &amp; Change Analysis</h4>
+                    <p class="card-desc">Track ahead: how are slopes, structures, or coastlines shifting over time?</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Dam operators, municipalities, mining engineers, bridge authorities, and land owners.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>Multi-epoch monitoring detects millimeter displacement trends before costly structural failure.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-07-deform.jpg" alt="Aerial concrete dam with emerald and gold structural monitoring grid overlay" loading="lazy" />
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="pillar-block">
+            <div class="pillar-head">
+              <h3>Management Platform</h3>
+              <p>Access maps, CAD models, and geospatial deliverables anytime, anywhere</p>
+            </div>
+
+            <div class="pillar-rows">
+              <article class="solution-row">
+                <div class="row-num">08</div>
+                <div class="solution-card">
+                  <div>
+                    <h4>Geospatial Data &amp; Web GIS Interface</h4>
+                    <p class="card-desc">Inspecting project maps, layers, and assets anytime anywhere.</p>
+                  </div>
+                  <div class="card-meta-grid">
+                    <div class="meta-box">
+                      <h5>Used in</h5>
+                      <p>Engineering firms, municipalities, emergency operation teams, and decision-makers.</p>
+                    </div>
+                    <div class="meta-box">
+                      <h5>Why it matters</h5>
+                      <p>All-in-one user-friendly GIS dashboard, DWG/GeoTIFF exports, multi-user access on phone, tablet, and desktop.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="solution-media">
+                  <img src="assets/card-08-gis.jpg" alt="Dark-mode Web GIS geospatial mapping interface on a minimalist laptop" loading="lazy" />
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Cream Consultation Form Section (Exact SenseNet Layout) -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <h3>Want to Learn More? Book a Free Consultation.</h3>
+
+        <form class="consult-form" id="consultForm">
+          <div class="form-divider">Contact Information</div>
+
+          <div class="form-row">
+            <input type="text" id="fullName" name="fullName" placeholder="Full name*" required />
+            <input type="text" id="role" name="role" placeholder="Role / Job Title" />
+          </div>
+
+          <div class="form-field">
+            <input type="text" id="organization" name="organization" placeholder="Organization / Company Name*" required />
+          </div>
+
+          <div class="form-row">
+            <input type="email" id="email" name="email" placeholder="Email*" required />
+            <input type="tel" id="phone" name="phone" placeholder="Phone number" />
+          </div>
+
+          <div class="form-field">
+            <textarea id="details" name="details" placeholder="Please describe your location, assets, or surveying needs.*" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Book a Free Consultation</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Back to top strip (#2a4139) -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m18 15-6-6-6 6"/></svg>
+    <span>Back to top</span>
+  </a>
+
+  <!-- Footer (#0f1f1f) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logo">
+        <svg viewBox="0 0 100 108" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="qxFootGrad" x1="12" y1="88" x2="88" y2="18" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#2c6f9c"/>
+              <stop offset="52%" stop-color="#4e948c"/>
+              <stop offset="100%" stop-color="#c4d3cc"/>
+            </linearGradient>
+            <clipPath id="qxFootShield">
+              <path d="M50 14C37 14 25 18 17 22V54C17 74 33 88 50 96C67 88 83 74 83 54V22C75 18 63 14 50 14Z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#qxFootShield)" stroke="url(#qxFootGrad)" stroke-width="2.1" stroke-linecap="round">
+            <path d="M12 31C23 21 31 19 42 26C52 33 46 44 33 43C20 42 14 34 26 24"/>
+            <path d="M15 49C28 39 39 46 44 59C49 71 39 81 26 78"/>
+            <path d="M22 65C32 58 38 66 36 74C34 81 42 86 52 80C62 74 68 58 84 62"/>
+            <path d="M40 16C50 26 60 18 70 28C79 37 68 48 56 46C46 44 43 57 54 64C64 70 76 58 87 49"/>
+            <path d="M56 14C66 24 72 28 84 26"/>
+            <path d="M52 32C60 32 67 27 76 34"/>
+            <path d="M16 58C26 51 35 55 41 64"/>
+            <path d="M60 76C68 72 74 75 81 71"/>
+          </g>
+          <path d="M50 14C37 14 25 18 17 22V54C17 74 33 88 50 96C67 88 83 74 83 54V22C75 18 63 14 50 14Z" stroke="url(#qxFootGrad)" stroke-width="3.2" stroke-linejoin="round"/>
+          <g stroke="url(#qxFootGrad)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M50 4V96"/>
+            <path d="M33 7V86"/>
+            <path d="M67 7V86"/>
+            <path d="M8 29H92"/>
+            <path d="M8 50H92"/>
+            <path d="M11 71H89"/>
+          </g>
+          <g fill="#0f1f1f" stroke="url(#qxFootGrad)" stroke-width="2.2">
+            <circle cx="33" cy="29" r="3.4"/>
+            <circle cx="50" cy="29" r="3.4"/>
+            <circle cx="67" cy="29" r="3.4"/>
+            <circle cx="50" cy="50" r="3.8"/>
+            <circle cx="67" cy="50" r="3.4"/>
+            <circle cx="33" cy="71" r="3.6"/>
+            <circle cx="67" cy="71" r="3.4"/>
+          </g>
+        </svg>
+        <span class="footer-brand-primary">QUANTIX</span>
+        <span class="footer-brand-sub">GEOCONSULT</span>
+      </div>
+
+      <p class="footer-tagline">Precision Geomatic Engineering, Surveying and Mapping</p>
+
+      <div class="footer-ctas">
+        <a href="#solutions" class="footer-btn">How It Works</a>
+        <a href="#contact" class="footer-btn">Request a Quote</a>
+      </div>
+
+      <div class="footer-capsule">
+        <div class="fc-item">
+          <span class="fc-circle">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <span>+000 (000) 000-0000</span>
+        </div>
+
+        <div class="fc-item">
+          <span class="fc-circle">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </span>
+          <span>info@quantixgeoconsult.com</span>
+        </div>
+
+        <div class="fc-socials">
+          <div class="fc-social-row">
+            <a href="#contact" aria-label="LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </a>
+            <a href="#contact" aria-label="X">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#contact" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+          </div>
+          <div class="fc-social-row">
+            <a href="#contact" aria-label="YouTube">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+            </a>
+            <a href="#contact" aria-label="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="fc-item">
+          <span class="fc-circle">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <span>123 Survey Avenue,<br/>Your City, Country</span>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2026 QUANTIX Geoconsult. All rights reserved. &nbsp;|&nbsp; <a href="#contact">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
